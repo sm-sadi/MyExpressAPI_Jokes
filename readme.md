@@ -2,7 +2,7 @@
 
 This is an Express.js API for managing jokes.
 
-This is my project built entirely on my own using Node.js and Express.
+This is my project built using Node.js and Express.
 It also serves as my personal learning notes, 
 so the code may be simple and straightforward.
 
